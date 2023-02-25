@@ -1,6 +1,6 @@
 Welcome to the Project1 wiki!
 ***
-## [Database Schema](https://dbdiagram.io/d/63606b385170fb6441d33429)
+## [Database Schema](https://res.cloudinary.com/dkul3ouvi/image/upload/v1677361225/xercise__SQL_Database_Tables_Visualizer_wokenl.png)
 
 ## [ApI Docs](https://github.com/johnny-2123/Project1/wiki/API-Docs)
 
