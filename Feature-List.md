@@ -35,7 +35,7 @@
 
 ## Profile Icon
 ### As a logged in user, click on the profile icon from any page to open the user drop-down menu
-<img width="645" alt="image" src="https://user-images.githubusercontent.com/95261336/224141964-070e4d9f-5394-4204-8780-d2e2448efd1f.png">
+<img width="732" alt="Screenshot 2023-03-09 150721" src="https://user-images.githubusercontent.com/95261336/224142870-d9dba667-1412-4676-bbfa-8282765ecebe.png">
 
 
 
