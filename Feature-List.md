@@ -41,6 +41,12 @@
 ### Click on See My Groups to view groups you've created and joined
 <img width="692" alt="Screenshot 2023-03-09 150921" src="https://user-images.githubusercontent.com/95261336/224143297-b0b8b625-4139-49fe-a52d-e526d6570473.png">
 
+### Update and Delete buttons appear for groups you've created
+<img width="692" alt="Screenshot 2023-03-09 151102" src="https://user-images.githubusercontent.com/95261336/224143940-937ba09f-973c-49da-8e81-e39c1774c261.png">
+
+### unjoin button appears for group you are a member of but did not create
+<img width="692" alt="image" src="https://user-images.githubusercontent.com/95261336/224144311-4c5abe66-f958-4c5c-8284-26afdad0f3d4.png">
+
 
 ## Event Details Page
 ***
