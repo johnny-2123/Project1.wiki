@@ -19,13 +19,19 @@
 ### Create Delete and Update buttons show if you are the group organizer
 <img width="708" alt="Screenshot 2023-03-09 144606" src="https://user-images.githubusercontent.com/95261336/224137623-27877559-e244-4659-ac65-da68ee06a08f.png">
 
-## Upcoming and Past events show if any exist
+### Upcoming and Past events show if any exist
 <img width="708" alt="Screenshot 2023-03-09 144821" src="https://user-images.githubusercontent.com/95261336/224138111-d2f51a1a-dea7-4792-b95e-de225c784279.png">
 
 <img width="708" alt="Screenshot 2023-03-09 145015" src="https://user-images.githubusercontent.com/95261336/224138359-46841078-f2e2-4539-8e4f-296d396b6df3.png">
 
-## Click on the Members button to view group members
+### Click on the Members button to view group members
 <img width="645" alt="Screenshot 2023-03-09 145723" src="https://user-images.githubusercontent.com/95261336/224140530-9c8b1cef-d860-47ca-8fa0-10a3d96ef6c6.png">
+
+### Remove Member and change member status buttons appear if you are the group organizer
+<img width="645" alt="Screenshot 2023-03-09 150031" src="https://user-images.githubusercontent.com/95261336/224140899-d851204e-6ad1-4a3a-9621-4e6b90152e71.png">
+
+### Accept and Decline Request buttons appear if you are the group organizer
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/95261336/224141389-c8a064a2-d59b-425b-99fc-cf07e9774e16.png">
 
 
 ## Event Details Page
