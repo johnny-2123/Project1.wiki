@@ -31,7 +31,7 @@
 <img width="645" alt="Screenshot 2023-03-09 150031" src="https://user-images.githubusercontent.com/95261336/224140899-d851204e-6ad1-4a3a-9621-4e6b90152e71.png">
 
 ### Accept and Decline Request buttons appear if you are the group organizer
-<img width="645" alt="image" src="https://user-images.githubusercontent.com/95261336/224141389-c8a064a2-d59b-425b-99fc-cf07e9774e16.png">
+<img width="645" alt="Screenshot 2023-03-09 150200" src="https://user-images.githubusercontent.com/95261336/224141666-61397484-b05c-49bf-b764-0f057d1e22d6.png">
 
 
 ## Event Details Page
