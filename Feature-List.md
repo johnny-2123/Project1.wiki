@@ -34,9 +34,12 @@
 <img width="645" alt="Screenshot 2023-03-09 150200" src="https://user-images.githubusercontent.com/95261336/224141666-61397484-b05c-49bf-b764-0f057d1e22d6.png">
 
 ## Profile Icon
+***
 ### As a logged in user, click on the profile icon from any page to open the user drop-down menu
 <img width="732" alt="Screenshot 2023-03-09 150721" src="https://user-images.githubusercontent.com/95261336/224142870-d9dba667-1412-4676-bbfa-8282765ecebe.png">
 
+### Click on See My Groups to view groups you've created and joined
+<img width="692" alt="Screenshot 2023-03-09 150921" src="https://user-images.githubusercontent.com/95261336/224143297-b0b8b625-4139-49fe-a52d-e526d6570473.png">
 
 
 ## Event Details Page
