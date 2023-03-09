@@ -7,4 +7,4 @@ Welcome to the Project1 wiki!
 
 ## [ApI Docs](https://github.com/johnny-2123/Project1/wiki/API-Docs)
 
-## [Feature List]
+## [Feature List] (https://github.com/johnny-2123/Project1/wiki/Feature-List)
