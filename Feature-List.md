@@ -24,6 +24,10 @@
 
 <img width="708" alt="Screenshot 2023-03-09 145015" src="https://user-images.githubusercontent.com/95261336/224138359-46841078-f2e2-4539-8e4f-296d396b6df3.png">
 
+## Click on the Members button to view group members
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/95261336/224140201-c422cadf-6445-48eb-8f3b-0ad90a3ccc43.png">
+
+
 ## Event Details Page
 ***
 ### Click on the event details group container to view the group's details page
