@@ -1,5 +1,7 @@
 Welcome to the Project1 wiki!
 ***
+### Meetup Clone is a web application inspired by Meetup, that provides an online space to join groups and attend events with others who share your interests.  
+
 ## [Live Link to Portfolio Project](https://meetupclone-ndtq.onrender.com)
 ## [Database Schema](https://res.cloudinary.com/dkul3ouvi/image/upload/v1677361225/xercise__SQL_Database_Tables_Visualizer_wokenl.png)
 
