@@ -14,10 +14,23 @@
 ### Click anywhere inside a group container to be taken to that group's details page
 <img width="708" alt="Screenshot 2023-03-09 144120" src="https://user-images.githubusercontent.com/95261336/224136502-b91c1bd5-82bb-4096-8b1f-ff2aabca5336.png">
 
-##Group Details Page
+## Group Details Page
 ***
 ### Create Delete and Update buttons show if you are the group organizer
 <img width="708" alt="Screenshot 2023-03-09 144606" src="https://user-images.githubusercontent.com/95261336/224137623-27877559-e244-4659-ac65-da68ee06a08f.png">
+
+## Upcoming and Past events show if any exist
+<img width="708" alt="Screenshot 2023-03-09 144821" src="https://user-images.githubusercontent.com/95261336/224138111-d2f51a1a-dea7-4792-b95e-de225c784279.png">
+
+<img width="708" alt="Screenshot 2023-03-09 145015" src="https://user-images.githubusercontent.com/95261336/224138359-46841078-f2e2-4539-8e4f-296d396b6df3.png">
+
+## Event Details Page
+***
+### Click on the event details group container to view the group's details page
+<img width="563" alt="Screenshot 2023-03-09 145248" src="https://user-images.githubusercontent.com/95261336/224139008-3e5d411a-063d-4fe1-bcec-afd217624240.png">
+
+
+
 
 
 
