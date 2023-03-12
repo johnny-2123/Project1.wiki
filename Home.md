@@ -8,3 +8,15 @@ Welcome to the Project1 wiki!
 ## [ApI Docs](https://github.com/johnny-2123/Project1/wiki/API-Docs)
 
 ## [Feature List](https://github.com/johnny-2123/Project1/wiki/Feature-List)
+
+*** 
+This project was made using:
+* Javascript
+* React
+* Redux
+* Sequelize
+* HTML5
+* CSS3
+* Node.js
+* Express.js
+* Render
