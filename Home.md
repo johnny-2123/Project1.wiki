@@ -2,13 +2,6 @@ Welcome to the Project1 wiki!
 ***
 ### Meetup Clone is a web application inspired by Meetup, that provides an online space to join groups and attend events with others who share your interests.  
 
-## [Live Link to Portfolio Project](https://meetupclone-ndtq.onrender.com)
-## [Database Schema](https://res.cloudinary.com/dkul3ouvi/image/upload/v1677361225/xercise__SQL_Database_Tables_Visualizer_wokenl.png)
-
-## [ApI Docs](https://github.com/johnny-2123/Project1/wiki/API-Docs)
-
-## [Feature List](https://github.com/johnny-2123/Project1/wiki/Feature-List)
-
 *** 
 This project was made using:
 * Javascript
@@ -20,3 +13,12 @@ This project was made using:
 * Node.js
 * Express.js
 * Render
+
+
+## [Live Link to Portfolio Project](https://meetupclone-ndtq.onrender.com)
+## [Database Schema](https://res.cloudinary.com/dkul3ouvi/image/upload/v1677361225/xercise__SQL_Database_Tables_Visualizer_wokenl.png)
+
+## [ApI Docs](https://github.com/johnny-2123/Project1/wiki/API-Docs)
+
+## [Feature List](https://github.com/johnny-2123/Project1/wiki/Feature-List)
+
