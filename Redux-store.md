@@ -1,1 +1,1 @@
-<img width="401" alt="image" src="https://user-images.githubusercontent.com/95261336/224786180-995426a8-8c81-4193-adc2-b6da0cf16d1b.png">
+[Link to Redux Store](https://res.cloudinary.com/dkul3ouvi/image/upload/v1678729925/Redux_Store_myoupt.png)
